@@ -1,0 +1,15 @@
+2026/08/11-20:36:35.443598 f35f077ef020 Recovering log #29
+2026/08/11-20:36:35.449251 f35f077ef020 Delete type=3 #27
+2026/08/11-20:36:35.449330 f35f077ef020 Delete type=0 #29
+2026/08/11-20:38:48.341553 f35f06fdf020 Level-0 table #34: started
+2026/08/11-20:38:48.373028 f35f06fdf020 Level-0 table #34: 562735 bytes OK
+2026/08/11-20:38:48.374983 f35f06fdf020 Delete type=0 #32
+2026/08/11-20:38:48.377227 f35f06fdf020 Manual compaction at level-0 from '!adventures!dmtXhMn9G6rmYQM2' @ 72057594037927935 : 1 .. '!adventures!dmtXhMn9G6rmYQM2' @ 0 : 0; will stop at (end)
+2026/08/11-20:38:48.377271 f35f06fdf020 Manual compaction at level-1 from '!adventures!dmtXhMn9G6rmYQM2' @ 72057594037927935 : 1 .. '!adventures!dmtXhMn9G6rmYQM2' @ 0 : 0; will stop at '!adventures!dmtXhMn9G6rmYQM2' @ 4 : 1
+2026/08/11-20:38:48.377274 f35f06fdf020 Compacting 1@1 + 1@2 files
+2026/08/11-20:38:48.420240 f35f06fdf020 Generated table #35@1: 1 keys, 224020 bytes
+2026/08/11-20:38:48.420258 f35f06fdf020 Compacted 1@1 + 1@2 files => 224020 bytes
+2026/08/11-20:38:48.422152 f35f06fdf020 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/08/11-20:38:48.422250 f35f06fdf020 Delete type=2 #18
+2026/08/11-20:38:48.422395 f35f06fdf020 Delete type=2 #34
+2026/08/11-20:38:48.428489 f35f06fdf020 Manual compaction at level-1 from '!adventures!dmtXhMn9G6rmYQM2' @ 4 : 1 .. '!adventures!dmtXhMn9G6rmYQM2' @ 0 : 0; will stop at (end)

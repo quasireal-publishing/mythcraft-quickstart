@@ -1,0 +1,27 @@
+{
+  "id": "mythcraft-quick-start-guide",
+  "title": "MythCraft Quick Start Guide",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "mythcraft-qsg",
+      "label": "Quick Start Guide",
+      "path": "packs/mythcraft-qsg",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "mythcraft",
+      "flags": {}
+    }
+  ],
+  "description": ""
+}

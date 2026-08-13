@@ -1,0 +1,5 @@
+2026/07/22-03:56:11.617316 e6dec3fff020 Delete type=3 #1
+2026/07/22-04:06:17.611499 e6dec37ef020 Level-0 table #5: started
+2026/07/22-04:06:17.614882 e6dec37ef020 Level-0 table #5: 65491 bytes OK
+2026/07/22-04:06:17.616852 e6dec37ef020 Delete type=0 #3
+2026/07/22-04:06:17.626367 e6dec37ef020 Manual compaction at level-0 from '!folders!CovGlstygQr9E2Km' @ 72057594037927935 : 1 .. '!scenes.walls!wIomUPViIPm5tnQu.zOP6FlcGtUE59Xfl' @ 0 : 0; will stop at (end)
