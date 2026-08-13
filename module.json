@@ -1,6 +1,7 @@
 {
   "id": "mythcraft-quick-start-guide",
   "title": "MythCraft Quick Start Guide",
+  "manifest": "https://github.com/quasireal-publishing/mythcraft-quickstart/releases/latest/download/module.json",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "14",
